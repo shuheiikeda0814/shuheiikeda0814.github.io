@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>池田 周平 (Shuhei Ikeda, M.D.) — 個人ホームページ</title>
+  <meta name="description" content="医師 池田周平の個人ホームページ。経歴・業績(論文・学会発表)・研究活動などを掲載しています。">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='16' fill='%231a5276'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='sans-serif'>SI</text></svg>">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-inner">
+    <a class="site-title" href="./">Shuhei Ikeda, M.D.</a>
+    <nav class="site-nav">
+      <a href="#about">プロフィール</a>
+      <a href="#cv">経歴</a>
+      <a href="#publications">業績</a>
+      <a href="#contact">連絡先</a>
+      <a class="lang-switch" href="en/">English</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="hero-inner">
+    <!-- 顔写真を載せる場合:images/portrait.jpg を追加して、下の div を
+         <img class="portrait" src="images/portrait.jpg" alt="池田周平の写真"> に差し替えてください -->
+    <div class="portrait portrait-placeholder">写真<br>(任意)</div>
+    <div class="hero-text">
+      <!-- ※お名前の漢字表記をご確認ください -->
+      <h1>池田 周平</h1>
+      <p class="name-sub">Shuhei Ikeda, M.D.<span class="degree">(医学博士)</span><!-- 学位がない場合は左の span を削除 --></p>
+      <p class="affiliation">
+        ○○大学医学部 ○○科 <!-- 所属を記入 --><br>
+        ○○病院 ○○科 <!-- 兼務先など。不要なら削除 -->
+      </p>
+      <p class="keywords">専門分野:○○内科学/○○学 <!-- 専門分野を記入 --></p>
+    </div>
+  </div>
+</div>
+
+<main>
+
+  <div class="note">
+    <strong>【編集用メモ】</strong>このページの「○○」の部分はすべて仮の内容です。
+    <code>index.html</code>(日本語)と <code>en/index.html</code>(英語)をご自身の情報に書き換えてください。
+    書き換え方は README.md に説明があります。公開前にこのメモ(<code>class="note"</code> のブロック)は削除してください。
+  </div>
+
+  <section id="about">
+    <h2>プロフィール</h2>
+    <p>
+      医師の池田周平です。○○を専門とし、○○大学医学部○○科にて診療・研究・教育に従事しています。
+      主な研究テーマは○○で、特に○○に関心を持っています。
+      <!-- 2〜4文程度の自己紹介に書き換えてください -->
+    </p>
+  </section>
+
+  <section id="cv">
+    <h2>経歴</h2>
+
+    <h3>学歴</h3>
+    <table class="cv-table">
+      <tr><th>20XX年3月</th><td>○○大学 医学部医学科 卒業</td></tr>
+      <tr><th>20XX年3月</th><td>○○大学大学院 医学研究科 修了(医学博士)</td></tr>
+    </table>
+
+    <h3>職歴</h3>
+    <table class="cv-table">
+      <tr><th>20XX年4月</th><td>○○病院 初期研修医</td></tr>
+      <tr><th>20XX年4月</th><td>○○病院 ○○科 専攻医</td></tr>
+      <tr><th>20XX年4月</th><td>○○大学医学部 ○○科 助教</td></tr>
+      <tr><th>20XX年4月〜現在</th><td>○○大学医学部 ○○科 講師</td></tr>
+    </table>
+
+    <h3>資格・専門医</h3>
+    <ul class="plain-list">
+      <li>医師免許(20XX年取得)</li>
+      <li>日本○○学会 ○○専門医</li>
+      <li>日本○○学会 指導医</li>
+    </ul>
+
+    <h3>所属学会</h3>
+    <ul class="plain-list">
+      <li>日本○○学会</li>
+      <li>日本○○学会</li>
+      <li>American ○○ Association</li>
+    </ul>
+  </section>
+
+  <section id="publications">
+    <h2>業績</h2>
+
+    <h3>原著論文(英文)</h3>
+    <ol class="pub-list">
+      <li>
+        <span class="authors"><span class="me">Ikeda S</span>, Yamada T, Suzuki K, et al.</span>
+        Title of the article goes here.
+        <span class="journal">Journal Name.</span> 20XX;XX(X):XXX–XXX.
+        <a href="https://doi.org/10.XXXX/XXXXX" target="_blank" rel="noopener">doi:10.XXXX/XXXXX</a>
+      </li>
+      <li>
+        <span class="authors">Yamada T, <span class="me">Ikeda S</span>, et al.</span>
+        Another article title goes here.
+        <span class="journal">Journal Name.</span> 20XX;XX(X):XXX–XXX.
+      </li>
+    </ol>
+
+    <h3>原著論文(和文)</h3>
+    <ol class="pub-list">
+      <li>
+        <span class="authors"><span class="me">池田周平</span>, 山田太郎, 他.</span>
+        論文タイトル.
+        <span class="journal">雑誌名.</span> 20XX;XX(X):XXX–XXX.
+      </li>
+    </ol>
+
+    <h3>総説・著書</h3>
+    <ol class="pub-list">
+      <li>
+        <span class="authors"><span class="me">池田周平</span>.</span>
+        総説タイトル.
+        <span class="journal">雑誌名.</span> 20XX;XX:XXX–XXX.
+      </li>
+      <li>
+        <span class="authors"><span class="me">池田周平</span>(分担執筆).</span>
+        書籍タイトル(担当章:○○).
+        ○○出版, 20XX.
+      </li>
+    </ol>
+
+    <h3>学会発表</h3>
+    <ol class="pub-list">
+      <li>
+        <span class="authors"><span class="me">池田周平</span>, 他.</span>
+        発表演題名. 第XX回日本○○学会総会, 20XX年X月, ○○(口演).
+      </li>
+      <li>
+        <span class="authors"><span class="me">Ikeda S</span>, et al.</span>
+        Presentation title. International Conference on ○○, MonthName 20XX, City, Country (Poster).
+      </li>
+    </ol>
+
+    <h3>受賞</h3>
+    <ul class="plain-list">
+      <li>20XX年 第XX回日本○○学会 ○○賞</li>
+    </ul>
+
+    <h3>研究費・助成金</h3>
+    <ul class="plain-list">
+      <li>科学研究費助成事業(科研費)若手研究「研究課題名」(20XX–20XX年度, 研究代表者)</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>連絡先</h2>
+    <div class="contact-box">
+      <p>
+        Email: <a href="mailto:shuhei.ikeda.0814@gmail.com">shuhei.ikeda.0814@gmail.com</a>
+        <!-- 公開用メールアドレスに変更するか、公開したくない場合はこのブロックを削除してください -->
+      </p>
+      <p>
+        <!-- 必要に応じて以下を追加:
+        researchmap / ORCID / Google Scholar / X (Twitter) など -->
+        ORCID: <a href="https://orcid.org/0000-0000-0000-0000" target="_blank" rel="noopener">0000-0000-0000-0000</a><br>
+        researchmap: <a href="https://researchmap.jp/XXXXX" target="_blank" rel="noopener">researchmap.jp/XXXXX</a>
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    &copy; 2026 Shuhei Ikeda. All rights reserved.
+  </div>
+</footer>
+
+</body>
+</html>

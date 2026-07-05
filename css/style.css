@@ -1,0 +1,358 @@
+/* ==========================================================
+   Personal academic homepage — shared stylesheet
+   Edit the accent color below to change the site's theme.
+   ========================================================== */
+
+:root {
+  --accent: #1a5276;        /* deep navy blue */
+  --accent-light: #eaf2f8;
+  --text: #212a2f;
+  --text-muted: #5d6d74;
+  --border: #dde4e8;
+  --bg: #ffffff;
+  --bg-alt: #f7f9fa;
+  --max-width: 860px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 4.5rem;
+}
+
+body {
+  font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN",
+    "Hiragino Sans", "Noto Sans JP", Meiryo, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.75;
+  font-size: 16px;
+}
+
+/* ---------- Header / navigation ---------- */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--accent);
+  color: #fff;
+}
+
+.nav-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0.6rem 1.25rem;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+}
+
+.site-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: #fff;
+  text-decoration: none;
+  margin-right: auto;
+  white-space: nowrap;
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  align-items: center;
+}
+
+.site-nav a {
+  color: rgba(255, 255, 255, 0.92);
+  text-decoration: none;
+  font-size: 0.9rem;
+  padding: 0.3rem 0.55rem;
+  border-radius: 4px;
+}
+
+.site-nav a:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.lang-switch {
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+/* ---------- Hero ---------- */
+
+.hero {
+  background: linear-gradient(180deg, var(--accent-light), var(--bg));
+  border-bottom: 1px solid var(--border);
+}
+
+.hero-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 3rem 1.25rem 2.5rem;
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.portrait {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #fff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+  background: #cfd8dc;
+  flex-shrink: 0;
+}
+
+.portrait-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+.hero-text h1 {
+  font-size: 1.9rem;
+  line-height: 1.3;
+  color: var(--accent);
+}
+
+.hero-text .name-sub {
+  font-size: 1rem;
+  color: var(--text-muted);
+  margin-top: 0.15rem;
+}
+
+.hero-text .degree {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+.hero-text .affiliation {
+  margin-top: 0.75rem;
+  font-size: 0.98rem;
+}
+
+.hero-text .keywords {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+/* ---------- Layout ---------- */
+
+main {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 1rem 1.25rem 3rem;
+}
+
+section {
+  margin-top: 2.75rem;
+}
+
+section h2 {
+  font-size: 1.35rem;
+  color: var(--accent);
+  border-bottom: 3px solid var(--accent);
+  padding-bottom: 0.35rem;
+  margin-bottom: 1.1rem;
+}
+
+section h3 {
+  font-size: 1.05rem;
+  color: var(--accent);
+  margin: 1.5rem 0 0.6rem;
+}
+
+p + p {
+  margin-top: 0.75rem;
+}
+
+/* ---------- CV tables ---------- */
+
+.cv-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.cv-table th,
+.cv-table td {
+  text-align: left;
+  vertical-align: top;
+  padding: 0.55rem 0.75rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.cv-table th {
+  white-space: nowrap;
+  width: 11em;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.cv-table tr:nth-child(odd) td,
+.cv-table tr:nth-child(odd) th {
+  background: var(--bg-alt);
+}
+
+/* ---------- Publication lists ---------- */
+
+.pub-list {
+  list-style: none;
+  counter-reset: pub;
+}
+
+.pub-list li {
+  counter-increment: pub;
+  position: relative;
+  padding: 0.55rem 0 0.55rem 2.4rem;
+  border-bottom: 1px dashed var(--border);
+  font-size: 0.95rem;
+}
+
+.pub-list li::before {
+  content: counter(pub) ".";
+  position: absolute;
+  left: 0.25rem;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.pub-list .authors {
+  font-weight: 400;
+}
+
+.pub-list .me {
+  font-weight: 700;
+}
+
+.pub-list .journal {
+  font-style: italic;
+}
+
+.pub-list a {
+  color: var(--accent);
+}
+
+/* ---------- Simple bullet lists ---------- */
+
+.plain-list {
+  list-style: none;
+}
+
+.plain-list li {
+  position: relative;
+  padding: 0.3rem 0 0.3rem 1.2rem;
+}
+
+.plain-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.95em;
+  width: 0.5em;
+  height: 0.5em;
+  background: var(--accent);
+  border-radius: 2px;
+}
+
+/* ---------- Notes & contact ---------- */
+
+.note {
+  background: var(--accent-light);
+  border-left: 4px solid var(--accent);
+  padding: 0.75rem 1rem;
+  font-size: 0.9rem;
+  border-radius: 0 4px 4px 0;
+  margin: 1rem 0;
+}
+
+.contact-box {
+  background: var(--bg-alt);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 1.25rem 1.5rem;
+}
+
+.contact-box a {
+  color: var(--accent);
+  word-break: break-all;
+}
+
+/* ---------- Footer ---------- */
+
+.site-footer {
+  border-top: 1px solid var(--border);
+  background: var(--bg-alt);
+  margin-top: 2rem;
+}
+
+.footer-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 1.25rem;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 640px) {
+  .hero-inner {
+    flex-direction: column;
+    text-align: center;
+    padding: 2rem 1.25rem;
+  }
+
+  .hero-text h1 {
+    font-size: 1.55rem;
+  }
+
+  .cv-table th {
+    width: 7.5em;
+    white-space: normal;
+  }
+}
+
+/* ---------- Print (CV printing) ---------- */
+
+@media print {
+  .site-header,
+  .site-footer,
+  .lang-switch,
+  .note {
+    display: none;
+  }
+
+  body {
+    font-size: 11pt;
+  }
+
+  .hero {
+    background: none;
+    border: none;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+}

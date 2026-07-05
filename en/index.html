@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shuhei Ikeda, M.D. — Personal Homepage</title>
+  <meta name="description" content="Personal homepage of Shuhei Ikeda, M.D. — curriculum vitae, publications, and research activities.">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='16' fill='%231a5276'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='sans-serif'>SI</text></svg>">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-inner">
+    <a class="site-title" href="./">Shuhei Ikeda, M.D.</a>
+    <nav class="site-nav">
+      <a href="#about">About</a>
+      <a href="#cv">CV</a>
+      <a href="#publications">Publications</a>
+      <a href="#contact">Contact</a>
+      <a class="lang-switch" href="../">日本語</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="hero-inner">
+    <!-- To show a portrait photo: add images/portrait.jpg at the repository root
+         and replace the div below with
+         <img class="portrait" src="../images/portrait.jpg" alt="Portrait of Shuhei Ikeda"> -->
+    <div class="portrait portrait-placeholder">Photo<br>(optional)</div>
+    <div class="hero-text">
+      <h1>Shuhei Ikeda</h1>
+      <p class="name-sub">M.D., Ph.D. <!-- adjust degrees as appropriate --></p>
+      <p class="affiliation">
+        Department of ○○, ○○ University School of Medicine<br>
+        Department of ○○, ○○ Hospital <!-- delete if not needed -->
+      </p>
+      <p class="keywords">Specialty: ○○ / Research interests: ○○</p>
+    </div>
+  </div>
+</div>
+
+<main>
+
+  <div class="note">
+    <strong>[Editing note]</strong> All the “○○ / XX” parts on this page are placeholders.
+    Replace them with your own information in <code>en/index.html</code> (this page) and
+    <code>index.html</code> (Japanese). See README.md for instructions, and delete this
+    note block (<code>class="note"</code>) before publishing.
+  </div>
+
+  <section id="about">
+    <h2>About</h2>
+    <p>
+      I am a physician specializing in ○○ at the Department of ○○, ○○ University
+      School of Medicine, where I am engaged in clinical practice, research, and education.
+      My main research interests are ○○, with a particular focus on ○○.
+      <!-- Replace with a short 2–4 sentence bio -->
+    </p>
+  </section>
+
+  <section id="cv">
+    <h2>Curriculum Vitae</h2>
+
+    <h3>Education</h3>
+    <table class="cv-table">
+      <tr><th>20XX</th><td>M.D., ○○ University School of Medicine</td></tr>
+      <tr><th>20XX</th><td>Ph.D., Graduate School of Medicine, ○○ University</td></tr>
+    </table>
+
+    <h3>Professional Experience</h3>
+    <table class="cv-table">
+      <tr><th>20XX–20XX</th><td>Junior Resident, ○○ Hospital</td></tr>
+      <tr><th>20XX–20XX</th><td>Senior Resident, Department of ○○, ○○ Hospital</td></tr>
+      <tr><th>20XX–20XX</th><td>Assistant Professor, Department of ○○, ○○ University</td></tr>
+      <tr><th>20XX–present</th><td>Lecturer, Department of ○○, ○○ University</td></tr>
+    </table>
+
+    <h3>Board Certifications &amp; Licenses</h3>
+    <ul class="plain-list">
+      <li>Medical License, Japan (20XX)</li>
+      <li>Board Certified ○○ Specialist, Japanese Society of ○○</li>
+      <li>Certified Instructor, Japanese Society of ○○</li>
+    </ul>
+
+    <h3>Professional Memberships</h3>
+    <ul class="plain-list">
+      <li>Japanese Society of ○○</li>
+      <li>Japanese Association of ○○</li>
+      <li>American ○○ Association</li>
+    </ul>
+  </section>
+
+  <section id="publications">
+    <h2>Publications</h2>
+
+    <h3>Original Articles (Peer-Reviewed)</h3>
+    <ol class="pub-list">
+      <li>
+        <span class="authors"><span class="me">Ikeda S</span>, Yamada T, Suzuki K, et al.</span>
+        Title of the article goes here.
+        <span class="journal">Journal Name.</span> 20XX;XX(X):XXX–XXX.
+        <a href="https://doi.org/10.XXXX/XXXXX" target="_blank" rel="noopener">doi:10.XXXX/XXXXX</a>
+      </li>
+      <li>
+        <span class="authors">Yamada T, <span class="me">Ikeda S</span>, et al.</span>
+        Another article title goes here.
+        <span class="journal">Journal Name.</span> 20XX;XX(X):XXX–XXX.
+      </li>
+    </ol>
+
+    <h3>Original Articles (in Japanese)</h3>
+    <ol class="pub-list">
+      <li>
+        <span class="authors"><span class="me">Ikeda S</span>, Yamada T, et al.</span>
+        Article title (in Japanese).
+        <span class="journal">Journal Name (in Japanese).</span> 20XX;XX(X):XXX–XXX.
+      </li>
+    </ol>
+
+    <h3>Reviews &amp; Book Chapters</h3>
+    <ol class="pub-list">
+      <li>
+        <span class="authors"><span class="me">Ikeda S</span>.</span>
+        Review title goes here.
+        <span class="journal">Journal Name.</span> 20XX;XX:XXX–XXX.
+      </li>
+      <li>
+        <span class="authors"><span class="me">Ikeda S</span> (chapter author).</span>
+        Book title (Chapter: ○○). ○○ Publishing, 20XX.
+      </li>
+    </ol>
+
+    <h3>Conference Presentations</h3>
+    <ol class="pub-list">
+      <li>
+        <span class="authors"><span class="me">Ikeda S</span>, et al.</span>
+        Presentation title. The XXth Annual Meeting of the Japanese Society of ○○,
+        MonthName 20XX, City, Japan (Oral).
+      </li>
+      <li>
+        <span class="authors"><span class="me">Ikeda S</span>, et al.</span>
+        Presentation title. International Conference on ○○,
+        MonthName 20XX, City, Country (Poster).
+      </li>
+    </ol>
+
+    <h3>Awards</h3>
+    <ul class="plain-list">
+      <li>20XX — ○○ Award, the XXth Annual Meeting of the Japanese Society of ○○</li>
+    </ul>
+
+    <h3>Grants</h3>
+    <ul class="plain-list">
+      <li>JSPS KAKENHI Grant-in-Aid for Early-Career Scientists, “Project title” (FY20XX–20XX, Principal Investigator)</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="contact-box">
+      <p>
+        Email: <a href="mailto:shuhei.ikeda.0814@gmail.com">shuhei.ikeda.0814@gmail.com</a>
+        <!-- Change to your public contact address, or delete this block if you prefer not to publish one -->
+      </p>
+      <p>
+        ORCID: <a href="https://orcid.org/0000-0000-0000-0000" target="_blank" rel="noopener">0000-0000-0000-0000</a><br>
+        researchmap: <a href="https://researchmap.jp/XXXXX" target="_blank" rel="noopener">researchmap.jp/XXXXX</a>
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    &copy; 2026 Shuhei Ikeda. All rights reserved.
+  </div>
+</footer>
+
+</body>
+</html>
